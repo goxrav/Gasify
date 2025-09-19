@@ -1,0 +1,68 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Build and cache output
+dist/
+dist-ssr/
+build/
+.next/
+out/
+coverage/
+.vite/
+.cache/
+frontend/dist/
+frontend/.cache/
+frontend/coverage/
+backend/dist/
+backend/.cache/
+backend/coverage/
+
+# Environment and secrets
+.env
+.env.*.local
+.env.local
+.env.development
+.env.production
+**/.env
+**/.env.*
+backend/firebaseServiceAccount.json
+**/firebaseServiceAccount.json
+secrets.*
+*.secret.*
+
+# Firebase
+frontend/src/firebase
+firebaserc
+firebase-debug.log
+firebase-debug.*
+firebase.json
+firestore.*
+storage.rules
+**/.firebase/
+**/firebase-debug.*
+
+# Editor/IDE files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.AppleDouble
+.LSOverride
+
+# Test and snapshots
+__snapshots__/
+*.spec.js
+*.test.js
+*.test.ts
+*.coverage/
